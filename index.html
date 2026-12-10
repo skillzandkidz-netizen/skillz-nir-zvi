@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SKILLZ ניר צבי · מפגש ניסיון ללא עלות 21.12</title>
-<meta name="description" content="קבוצת כישורים חברתיים בטבע לילדים ולילדות בגילאי 7–12. חוות טבע האדם, ניר צבי, ימי שני 16:30–18:00. מפגש ניסיון ללא עלות ביום שני 21.12.">
+<meta name="description" content="12 מפגשים של כישורים חברתיים בטבע לילדים ולילדות בגילאי 7–12. חוות טבע האדם, ניר צבי, ימי שני 16:30–18:00. מפגש ניסיון ללא עלות ביום שני 21.12.">
 <meta property="og:title" content="להעז לנסות. להתמודד כשקשה. להרגיש שייך.">
 <meta property="og:description" content="SKILLZ בניר צבי · מפגש ניסיון ללא עלות ביום שני 21.12 · 16:30–18:00">
 <meta property="og:image" content="https://skillzandkidz-netizen.github.io/skillz-nir-zvi/img/og.jpg">
@@ -49,7 +49,7 @@ h3{font:700 21px/1.3 'Rubik';color:var(--olive)}
 .badge b{font:800 clamp(34px,8.5vw,46px)/1.05 Rubik;margin:2px 0}
 @keyframes badgeIn{from{opacity:0;transform:scale(.3) rotate(-25deg)}}
 @keyframes float{50%{transform:translateY(-8px)}}
-.ticker{position:absolute;right:18px;left:200px;bottom:64px;z-index:4;color:#fff;font:700 clamp(19px,5vw,26px)/1.25 Rubik;text-shadow:0 2px 12px rgba(0,0,0,.45);min-height:2.6em;display:flex;align-items:flex-end}
+.ticker{position:absolute;right:20px;left:20px;top:41%;z-index:4;color:#fff;font:800 clamp(30px,8.6vw,50px)/1.12 Rubik;text-shadow:0 3px 18px rgba(0,0,0,.6),0 1px 3px rgba(0,0,0,.5);min-height:2.3em;display:flex;align-items:center}
 .ticker span{display:block;animation:tick 3.2s ease both}
 @keyframes tick{0%{opacity:0;transform:translateY(16px)}14%,84%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-12px)}}
 .hero .wrap{padding-top:6px}
@@ -214,14 +214,34 @@ footer img{width:130px;margin:0 auto 8px}
 .sticky.on{transform:none}
 .sticky .btn{margin:0 auto;max-width:520px}
 
+
+/* illustrations */
+.doodle{position:absolute;width:var(--s,64px);height:var(--s,64px);z-index:2;pointer-events:none;animation:sway 5s ease-in-out infinite;transform-origin:50% 90%}
+.doodle *{fill:none;stroke:var(--dc,#5A6E4B);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.doodle .acc{fill:var(--ac,#C8323A);stroke:none;opacity:.9}
+.doodle path,.doodle circle{stroke-dasharray:300;stroke-dashoffset:300}
+.doodle.shown path,.doodle.shown circle{animation:dd 1.8s ease forwards}
+@keyframes dd{to{stroke-dashoffset:0}}
+@keyframes sway{50%{transform:rotate(6deg)}}
+.wrap{position:relative}
+/* moments: polaroids */
+.moments h2{text-align:center}
+.moments .lead2{text-align:center;color:var(--soft);margin-bottom:8px}
+.polas{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin-top:22px}
+.pola{background:#fff;padding:9px 9px 12px;border-radius:6px;box-shadow:0 10px 24px rgba(61,74,51,.16);transform:rotate(var(--r));position:relative;transition:transform .35s}
+.pola:hover{transform:rotate(0) scale(1.04);z-index:3}
+.pola:before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:22px;margin-left:-35px;background:rgba(233,220,198,.85);transform:rotate(calc(var(--r) * -1.5))}
+.pola img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:var(--pos,50% 50%);border-radius:3px}
+.pola figcaption{font:500 15px/1.3 Rubik;color:var(--deep);text-align:center;margin-top:8px}
+.pola.rv{transform:translateY(30px) rotate(0)}.pola.rv.shown{transform:rotate(var(--r))}
 /* reveal */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.8,.2,1)}
 .rv.shown{opacity:1;transform:none}
 .rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
-@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.h1 .w{opacity:1;transform:none}.pair .ph{opacity:1;transform:none}.slides .ph:first-child{opacity:1}}
-@media (min-width:760px){body{font-size:19px}.band{height:400px}.pair .ph{width:150px;height:150px}.ticker{left:240px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.h1 .w{opacity:1;transform:none}.pair .ph{opacity:1;transform:none}.slides .ph:first-child{opacity:1}.doodle path,.doodle circle{stroke-dashoffset:0}}
+@media (min-width:760px){body{font-size:19px}.band{height:400px}.pair .ph{width:150px;height:150px}}
 </style>
-<noscript><style>.rv{opacity:1;transform:none}.h1 .w{opacity:1;transform:none}.pair .ph{opacity:1;transform:none}.msg .txt{display:inline}.msg .typing{display:none!important}</style></noscript>
+<noscript><style>.doodle path,.doodle circle{stroke-dashoffset:0}.rv{opacity:1;transform:none}.h1 .w{opacity:1;transform:none}.pair .ph{opacity:1;transform:none}.msg .txt{display:inline}.msg .typing{display:none!important}</style></noscript>
 </head>
 <body>
 <div id="prog"></div>
@@ -241,7 +261,7 @@ footer img{width:130px;margin:0 auto 8px}
   <div class="wrap">
     <h1 class="h1" id="h1">להעז לנסות.<br>להתמודד כשקשה.<br>להרגיש שייך.</h1>
     <p class="sub rv"><b>קבוצת כישורים חברתיים בטבע · SKILLZ</b><br>אחר הצהריים, פעם בשבוע, לילדים ולילדות בגילאי <span class="ltr">7–12</span></p>
-    <div class="facts rv d1"><span>חוות טבע האדם, ניר צבי</span><span>ימי שני <span class="ltr">16:30–18:00</span></span><span>10 מפגשים של שעה וחצי</span><span>קבוצה קטנה וקבועה</span></div>
+    <div class="facts rv d1"><span>חוות טבע האדם, ניר צבי</span><span>ימי שני <span class="ltr">16:30–18:00</span></span><span>12 מפגשים של שעה וחצי</span><span>קבוצה קטנה וקבועה</span></div>
     <div class="count rv d2" id="count" aria-live="polite"></div>
     <a class="btn rv d3" href="#form">אני רוצה להגיע למפגש הניסיון <span class="arr">←</span></a>
   </div>
@@ -264,7 +284,7 @@ footer img{width:130px;margin:0 auto 8px}
 <div class="band"><div class="ph px" style="--img:url(img/f-dome-field.jpg);--pos:50% 47%"></div><svg class="wave" viewBox="0 0 1240 100" preserveAspectRatio="none"><path d="M0 60 C 220 0, 420 110, 640 55 C 860 0, 1040 90, 1240 40 L1240 100 L0 100 Z" fill="#F8F2E9"/></svg></div>
 <section style="padding-top:20px">
   <div class="wrap">
-    <h2 class="rv">את מכירה את הרגעים האלה?</h2>
+    <svg class="doodle" viewBox="0 0 64 64" style="left:6px;top:-8px;--s:58px"><path d="M8 56 C8 26 30 8 58 6 C58 34 38 56 8 56 Z"/><path d="M8 56 L44 20"/><path d="M22 42 L20 30 M30 34 L34 24 M36 28 L44 30"/></svg><h2 class="rv">את מכירה את הרגעים האלה?</h2>
     <ul class="list">
       <li class="rv"><b>היא חוזרת הביתה ושותקת.</b> ורק בערב, במקלחת, זה יוצא: "אף אחת לא רצתה לשחק איתי בהפסקה."</li>
       <li class="rv"><b>משהו לא מצליח לו,</b> והדף נקרע, המשחק עף, ונשאר רק "אני לא יודע לעשות כלום".</li>
@@ -290,6 +310,7 @@ footer img{width:130px;margin:0 auto 8px}
     <figure class="wide" style="--r:-1deg"><img src="img/cushions-4062.jpg" alt="ישיבה במעגל סביב השולחן" loading="lazy"><figcaption>יושבים במעגל, ומקשיבים זה לזו</figcaption></figure>
     <figure style="--r:1deg"><img src="img/nz-7221.jpg" alt="שתי ילדות עובדות יחד על הכריות" loading="lazy"><figcaption>עובדות יחד</figcaption></figure>
     <figure style="--r:-1.5deg"><img src="img/nz-dome-circle.jpg" alt="מעגל על הכריות האדומות" loading="lazy" style="--pos:50% 60%"><figcaption>כל אחד ואחת עם מקום במעגל</figcaption></figure>
+    <figure style="--r:-1deg"><img src="img/smile-wave.jpg" alt="ילדה מחייכת ומנופפת" loading="lazy" style="--pos:50% 30%"><figcaption>ומחייכים</figcaption></figure>
     <figure style="--r:1.5deg"><img src="img/f-bread.jpg" alt="אופים פיתות על הסאג'" loading="lazy" style="--pos:50% 60%"><figcaption>ובחוץ: מדורה וסאג'</figcaption></figure>
   </div>
   <div class="dots" id="dots"></div>
@@ -308,16 +329,31 @@ footer img{width:130px;margin:0 auto 8px}
   </div>
 </section>
 
+<!-- MOMENTS -->
+<section class="moments" style="padding-top:10px">
+  <div class="wrap">
+    <svg class="doodle" viewBox="0 0 64 64" style="right:6px;top:-20px;--s:62px"><path d="M30 26 L12 56"/><path d="M22 10 L46 24 L40 34 L16 20 Z"/><path d="M46 24 L54 22"/><path d="M50 44 l4 -4 M54 50 l6 -1 M46 52 l1 6"/></svg><svg class="doodle" viewBox="0 0 64 64" style="left:6px;top:-12px;--s:58px"><path d="M10 30 H54 L50 52 H14 Z"/><path d="M6 30 H58"/><path d="M24 22 C22 16 28 14 26 8 M34 22 C32 16 38 14 36 8"/></svg>
+    <h2 class="rv">ככה זה נראה אצלנו</h2>
+    <p class="lead2 rv">ידיים בעבודה, פטישים, מדורה, וגם הרבה חיוכים.</p>
+    <div class="polas">
+      <figure class="pola rv" style="--r:-3deg"><img src="img/hammer-girl.jpg" alt="ילדה עובדת עם פטיש" loading="lazy" style="--pos:50% 45%"><figcaption>דופקים, מנסים, ושוב</figcaption></figure>
+      <figure class="pola rv d1" style="--r:2.5deg"><img src="img/smile-marsh.jpg" alt="ילדה מחייכת עם שיפודי מרשמלו" loading="lazy" style="--pos:50% 35%"><figcaption>מה שהכנו בעצמנו</figcaption></figure>
+      <figure class="pola rv d2" style="--r:2deg"><img src="img/hammers-deck.jpg" alt="ילדים עובדים עם פטישים" loading="lazy"><figcaption>כל אחד והפטיש שלו</figcaption></figure>
+      <figure class="pola rv d3" style="--r:-2.5deg"><img src="img/smile-tiedye.jpg" alt="ילדה מחייכת עם חולצה שצבעה" loading="lazy" style="--pos:50% 35%"><figcaption>צבענו בעצמנו</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <!-- TRACK -->
 <section style="padding-top:10px">
   <div class="wrap">
-    <h2 class="rv">המסלול: 10 מפגשים</h2>
+    <svg class="doodle" viewBox="0 0 64 64" style="left:4px;top:-14px;--s:60px"><circle cx="32" cy="32" r="11"/><path d="M32 6 V14 M32 50 V58 M6 32 H14 M50 32 H58 M13 13 L19 19 M45 45 L51 51 M51 13 L45 19 M19 45 L13 51"/></svg><h2 class="rv">המסלול: 12 מפגשים</h2>
     <p class="soft rv">כל מפגש שעה וחצי, באותה קבוצה קבועה, שבוע אחרי שבוע</p>
     <div class="track" id="track"><div class="fill" id="fill"></div>
-      <div class="stage rv"><div class="snum">1–2<small>מפגשים</small></div><div><b>שייכות וכישורים חברתיים</b><span>מכירים, בונים הסכמים, ולומדים לקרוא את מה שקורה בקבוצה</span></div></div>
-      <div class="stage rv"><div class="snum">3–5<small>מפגשים</small></div><div><b>הקול שלי</b><span>לעמוד על שלי בכבוד, ולבחור במה להתמקד</span></div></div>
-      <div class="stage rv"><div class="snum">6–8<small>מפגשים</small></div><div><b>כשקשה</b><span>כעס ותסכול, חשיבה גמישה, ולנסות שוב</span></div></div>
-      <div class="stage rv"><div class="snum">9–10<small>מפגשים</small></div><div><b>אחריות ועצמאות</b><span>משימה קבוצתית גדולה, ומפגש סיכום סביב המדורה</span></div></div>
+      <div class="stage rv"><div class="snum">1–3<small>מפגשים</small></div><div><b>שייכות וכישורים חברתיים</b><span>מכירים, בונים הסכמים, ולומדים לקרוא את מה שקורה בקבוצה</span></div></div>
+      <div class="stage rv"><div class="snum">4–6<small>מפגשים</small></div><div><b>הקול שלי</b><span>לעמוד על שלי בכבוד, ולבחור במה להתמקד</span></div></div>
+      <div class="stage rv"><div class="snum">7–9<small>מפגשים</small></div><div><b>כשקשה</b><span>כעס ותסכול, חשיבה גמישה, ולנסות שוב</span></div></div>
+      <div class="stage rv"><div class="snum">10–12<small>מפגשים</small></div><div><b>אחריות ועצמאות</b><span>משימה קבוצתית גדולה, ומפגש סיכום סביב המדורה</span></div></div>
     </div>
     <a class="btn rv" href="#form">אני רוצה להגיע למפגש הניסיון <span class="arr">←</span></a>
   </div>
@@ -343,10 +379,10 @@ footer img{width:130px;margin:0 auto 8px}
 </section>
 
 <!-- FAQ -->
-<div class="band" style="height:260px"><div class="ph px" style="--img:url(img/nz-7218.jpg);--pos:50% 75%"></div><svg class="wave" viewBox="0 0 1240 100" preserveAspectRatio="none"><path d="M0 60 C 220 0, 420 110, 640 55 C 860 0, 1040 90, 1240 40 L1240 100 L0 100 Z" fill="#F8F2E9"/></svg></div>
+<div class="band" style="height:260px"><div class="ph px" style="--img:url(img/cooking-table.jpg);--pos:50% 40%"></div><svg class="wave" viewBox="0 0 1240 100" preserveAspectRatio="none"><path d="M0 60 C 220 0, 420 110, 640 55 C 860 0, 1040 90, 1240 40 L1240 100 L0 100 Z" fill="#F8F2E9"/></svg></div>
 <section style="padding-top:16px">
   <div class="wrap">
-    <h2 class="rv">שאלות שהורים שואלים</h2>
+    <svg class="doodle" viewBox="0 0 64 64" style="left:6px;top:-6px;--s:52px"><path class="acc" d="M32 54 C14 42 6 32 10 20 C14 10 27 10 32 20 C37 10 50 10 54 20 C58 32 50 42 32 54 Z" style="opacity:.25"/><path d="M32 54 C14 42 6 32 10 20 C14 10 27 10 32 20 C37 10 50 10 54 20 C58 32 50 42 32 54 Z"/></svg><h2 class="rv">שאלות שהורים שואלים</h2>
     <div class="qgroup">על הקבוצה</div>
     <details><summary>צריך אבחון או בעיה חברתית כדי להצטרף?</summary><p>לא. גם ילדים מוקפי חברים צריכים ללמוד להתמודד עם "לא", להתפשר, להביע דעה ולנהל קונפליקט. כאן לא מחפשים מה "לא בסדר", אלא נותנים לכל ילד וילדה מקום לתרגל.</p></details>
     <details><summary>זו קבוצה טיפולית?</summary><p>לא. זו קבוצה חינוכית לכישורים חברתיים וכישורי חיים, ולא תחליף לטיפול כשיש בו צורך. אם אחשוב שזה לא הדבר הנכון לילד או לילדה שלכם, אגיד לכם.</p></details>
@@ -368,18 +404,18 @@ footer img{width:130px;margin:0 auto 8px}
 <section class="offer" style="padding-top:10px">
   <div class="wrap">
     <div class="olive trial rv">
-      <div><h3>מפגש ניסיון ללא עלות</h3><span style="font-size:16px;line-height:1.45;display:block">בואו להכיר את המקום, את הקבוצה ואותי, לפני שמחליטים. זה המפגש הראשון מתוך ה־10, וממשיכים משם, שבוע אחרי שבוע.</span></div>
+      <div><h3>מפגש ניסיון ללא עלות</h3><span style="font-size:16px;line-height:1.45;display:block">בואו להכיר את המקום, את הקבוצה ואותי, לפני שמחליטים. זה המפגש הראשון מתוך ה־12, וממשיכים משם, שבוע אחרי שבוע.</span></div>
       <div class="d"><span style="font-size:14px">יום שני</span><b class="ltr">21.12</b><span class="ltr" style="font-size:14px">16:30–18:00</span></div>
     </div>
-    <div class="price rv"><div><b style="font-size:19px">חוות טבע האדם, ניר צבי</b><div class="soft" style="font-size:15px">ימי שני <span class="ltr">16:30–18:00</span> · פתיחה <span class="ltr">21.12.2026</span></div></div><div class="p"><b><span class="ltr">2,225</span> ₪</b><span class="soft" style="font-size:14px">10 מפגשים</span></div></div>
-    <p class="small">10 מפגשים של שעה וחצי · גילאי <span class="ltr">7–12</span> · קבוצה קטנה וקבועה · פתיחת הקבוצה מותנית במספר הנרשמים</p>
+    <div class="price rv"><div><b style="font-size:19px">חוות טבע האדם, ניר צבי</b><div class="soft" style="font-size:15px">ימי שני <span class="ltr">16:30–18:00</span> · פתיחה <span class="ltr">21.12.2026</span></div></div><div class="p"><b><span class="ltr">2,555</span> ₪</b><span class="soft" style="font-size:14px">12 מפגשים</span></div></div>
+    <p class="small">12 מפגשים של שעה וחצי · גילאי <span class="ltr">7–12</span> · קבוצה קטנה וקבועה · פתיחת הקבוצה מותנית במספר הנרשמים</p>
   </div>
 </section>
 
 <!-- FORM -->
 <section id="form" style="padding-top:10px">
   <div class="wrap">
-    <h2 class="rv">שריינו מקום למפגש הניסיון</h2>
+    <svg class="doodle" viewBox="0 0 64 64" style="left:2px;top:-18px;--s:64px"><path class="acc" d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M12 56 L52 46 M12 46 L52 56"/></svg><h2 class="rv">שריינו מקום למפגש הניסיון</h2>
     <p class="soft rv" style="margin-bottom:16px">דקה אחת, שלושה שלבים קצרים. אחרי זה אחזור אליכם בעצמי.</p>
     <div class="formcard rv">
       <form id="reg" novalidate>
@@ -439,7 +475,7 @@ footer img{width:130px;margin:0 auto 8px}
 
 <section class="final">
   <div class="wrap">
-    <img class="sign rv" src="img/f-sign-crop.jpg" alt="שלט בחווה: כל יום הוא הזדמנות חדשה">
+    <svg class="doodle" viewBox="0 0 64 64" style="right:8%;top:10px;--s:54px;--dc:#fff"><path d="M8 56 C8 26 30 8 58 6 C58 34 38 56 8 56 Z"/><path d="M8 56 L44 20"/><path d="M22 42 L20 30 M30 34 L34 24 M36 28 L44 30"/></svg><svg class="doodle" viewBox="0 0 64 64" style="left:8%;top:60px;--s:58px;--dc:#fff;--ac:#F4C9B5"><path class="acc" d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M12 56 L52 46 M12 46 L52 56"/></svg><img class="sign rv" src="img/f-sign-crop.jpg" alt="שלט בחווה: כל יום הוא הזדמנות חדשה">
     <h2 class="rv">בואו נחזיר לילדים<br>את הניצוץ בעיניים.</h2>
     <a class="btn rv" href="#form">אני רוצה להגיע למפגש הניסיון <span class="arr">←</span></a>
     <a class="btn light rv" style="background:transparent;color:#fff;border-color:#fff" href="https://wa.me/972545622733?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%98%D7%A2%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%94%D7%A7%D7%91%D7%95%D7%A6%D7%94%20%D7%91%D7%A0%D7%99%D7%A8%20%D7%A6%D7%91%D7%99" target="_blank" rel="noopener">לשיחה איתי בוואטסאפ · <span class="ltr">054-5622733</span></a>
@@ -621,7 +657,7 @@ function confetti(){
 /* ===== תנועה בגלילה ===== */
 if(RM)document.querySelectorAll(".rv").forEach(el=>el.classList.add("shown"));
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("shown");io.unobserve(x.target);}}),{threshold:.12});
-document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+document.querySelectorAll(".rv,.doodle").forEach(el=>io.observe(el));
 // הודעות ההורים: "מקלידה..." ואז ההודעה
 const mio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const m=x.target;mio.unobserve(m);setTimeout(()=>m.classList.add("typed"),RM?0:900);}}),{threshold:.5});
 document.querySelectorAll(".msg").forEach(m=>mio.observe(m));
