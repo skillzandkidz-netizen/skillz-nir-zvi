@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKILLZ ניר צבי · מפגש ניסיון ללא עלות 21.12</title>
+<meta name="description" content="12 מפגשים של כישורים חברתיים בטבע לילדים ולילדות בגילאי 7–12. חוות טבע האדם, ניר צבי, ימי שני 16:30–18:00. מפגש ניסיון ללא עלות ביום שני 21.12.">
+<meta property="og:title" content="להעז לנסות. להתמודד כשקשה. להרגיש שייך.">
+<meta property="og:description" content="SKILLZ בניר צבי · מפגש ניסיון ללא עלות ביום שני 21.12 · 16:30–18:00">
+<meta property="og:image" content="https://skillzandkidz-netizen.github.io/skillz-nir-zvi/img/og.jpg">
+<meta name="theme-color" content="#5A6E4B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F8F2E9;--olive:#5A6E4B;--deep:#3D4A33;--soft:#7B8A6E;--line:rgba(90,110,75,.18);--chat:#EFE7D9;--red:#C8323A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{background:var(--cream);color:var(--deep);font:400 18px/1.6 'Rubik',sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+b{font-weight:700}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+section{padding:46px 0;position:relative}
+h1{font:800 clamp(36px,9vw,58px)/1.06 'Rubik';color:var(--olive)}
+h2{font:800 clamp(28px,6.6vw,40px)/1.12 'Rubik';color:var(--olive);margin-bottom:14px}
+h3{font:700 21px/1.3 'Rubik';color:var(--olive)}
+.soft{color:var(--soft)}
+
+/* progress bar */
+#prog{position:fixed;top:0;right:0;height:4px;width:0;background:var(--olive);z-index:60;transition:width .1s linear}
+
+/* photo band + wave */
+.band{position:relative;height:300px;overflow:hidden}
+.band .ph{position:absolute;inset:-6% 0;background:var(--img) var(--pos,50% 50%)/cover no-repeat;will-change:transform}
+.band svg.wave{position:absolute;left:0;bottom:-1px;width:100%;height:60px;z-index:3}
+.band svg.wave.top{top:-1px;bottom:auto;transform:scaleY(-1)}
+
+/* hero */
+.hero .band{height:min(118vw,600px)}
+.slides .ph{opacity:0;transition:opacity 1.6s ease;animation:kb 14s ease-in-out infinite alternate}
+.slides .ph.on{opacity:1}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.1)}}
+.hero .band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,38,25,.45),rgba(30,38,25,0) 38%),radial-gradient(ellipse 80% 50% at 50% 100%,rgba(30,38,25,.35),transparent);z-index:1}
+.hero .logo{position:absolute;top:18px;right:18px;width:min(30vw,150px);z-index:4;animation:drop .9s .2s both cubic-bezier(.2,.8,.2,1)}
+@keyframes drop{from{opacity:0;transform:translateY(-20px)}}
+.badge{position:absolute;left:18px;bottom:44px;z-index:4;width:clamp(128px,31vw,170px);aspect-ratio:1;border-radius:50%;background:var(--olive);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:500 15px/1.2 Rubik;box-shadow:0 0 0 5px var(--cream),0 0 0 8px var(--olive);animation:badgeIn 1s .5s both cubic-bezier(.3,1.5,.5,1),float 4.5s 1.5s ease-in-out infinite}
+.badge b{font:800 clamp(34px,8.5vw,46px)/1.05 Rubik;margin:2px 0}
+@keyframes badgeIn{from{opacity:0;transform:scale(.3) rotate(-25deg)}}
+@keyframes float{50%{transform:translateY(-8px)}}
+.ticker{position:absolute;right:20px;left:20px;top:41%;z-index:4;color:#fff;font:800 clamp(30px,8.6vw,50px)/1.12 Rubik;text-shadow:0 3px 18px rgba(0,0,0,.6),0 1px 3px rgba(0,0,0,.5);min-height:2.3em;display:flex;align-items:center}
+.ticker span{display:block;animation:tick 3.2s ease both}
+@keyframes tick{0%{opacity:0;transform:translateY(16px)}14%,84%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-12px)}}
+.hero .wrap{padding-top:6px}
+.h1 .w{display:inline-block;opacity:0;transform:translateY(26px);animation:wup .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes wup{to{opacity:1;transform:none}}
+.sub{font-size:19px;margin-top:14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.facts span{background:#fff;border-radius:30px;padding:7px 14px;font:500 15px Rubik;color:var(--deep);box-shadow:0 2px 8px rgba(61,74,51,.06)}
+.count{display:flex;gap:8px;margin-top:20px;align-items:center;flex-wrap:wrap}
+.count .lbl{font:500 15px Rubik;color:var(--soft);width:100%}
+.count div.u{background:var(--olive);color:#fff;border-radius:14px;min-width:64px;text-align:center;padding:6px 8px}
+.count div.u b{display:block;font:800 26px/1.1 Rubik}
+.count div.u small{font-size:12px;opacity:.85}
+
+.btn{display:block;width:100%;text-align:center;background:var(--olive);color:#fff;text-decoration:none;border:0;border-radius:60px;padding:16px 22px;font:700 19px Rubik;box-shadow:0 4px 0 var(--deep);cursor:pointer;margin-top:22px;position:relative;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--deep)}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--deep)}
+.btn.light{background:#fff;color:var(--olive);border:2px solid var(--olive);box-shadow:none;font-size:17px;padding:13px 18px;margin-top:10px}
+.btn:not(.light):after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.3),transparent);animation:sheen 4.5s ease-in-out infinite}
+@keyframes sheen{0%,70%{left:-60%}100%{left:130%}}
+.btn .arr{display:inline-block;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(-6px)}}
+
+/* quiz */
+.quiz{background:#fff;border-radius:26px;padding:26px 20px;box-shadow:0 10px 30px rgba(61,74,51,.07)}
+.opts{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.opt{border:2px solid var(--olive);background:#fff;color:var(--olive);border-radius:30px;padding:10px 16px;font:500 16px Rubik;cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.opt:hover{transform:translateY(-2px)}
+.opt:active{transform:scale(.95)}
+.opt[aria-pressed=true]{background:var(--olive);color:#fff}
+.ans{background:var(--cream);border-radius:18px;padding:14px 16px;margin-top:10px;border-right:5px solid var(--olive);animation:pop .4s cubic-bezier(.2,.8,.2,1)}
+.ans b{display:block;color:var(--olive)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.quiz .hint{font-size:15px;margin-top:12px}
+
+/* lists, boxes */
+.list{list-style:none;margin-top:8px}
+.list li{position:relative;padding:9px 26px 9px 0;font-size:18px}
+.list li:before{content:"";position:absolute;right:2px;top:19px;width:11px;height:11px;border-radius:50%;background:var(--olive);box-shadow:0 0 0 0 rgba(90,110,75,.4)}
+.list li.shown:before{animation:ping 1.2s .3s}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(90,110,75,.45)}100%{box-shadow:0 0 0 12px rgba(90,110,75,0)}}
+.box{background:#fff;border-radius:22px;padding:20px 22px;margin-top:18px}
+.olive{background:var(--olive);color:#fff;border-radius:22px;padding:22px;margin-top:18px}
+.olive h3{color:#fff;font-size:23px;margin-bottom:6px}
+
+/* the dome / cushions */
+.dome{background:var(--deep);color:#fff;padding:54px 0 40px;overflow:hidden}
+.dome h2{color:#fff}
+.dome .lead{color:rgba(255,255,255,.88);font-size:18px}
+.dome .kicker{display:inline-flex;align-items:center;gap:8px;font:700 15px Rubik;color:#F4C9B5;margin-bottom:8px}
+.dome .kicker i{width:14px;height:14px;border-radius:4px;background:var(--red);display:inline-block;transform:rotate(45deg)}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 18px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:none;width:min(72vw,340px);aspect-ratio:3/4;border-radius:26px;overflow:hidden;scroll-snap-align:center;position:relative;box-shadow:0 14px 30px rgba(0,0,0,.3);transform:rotate(var(--r,0deg));transition:transform .4s}
+.reel figure.wide{width:min(88vw,520px);aspect-ratio:4/3}
+.reel figure:hover{transform:rotate(0) scale(1.02)}
+.reel img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
+.reel figcaption{position:absolute;bottom:0;right:0;left:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(20,25,16,.78));font:500 15px/1.35 Rubik}
+.dots{display:flex;justify-content:center;gap:7px;margin-top:10px}
+.dots i{width:8px;height:8px;border-radius:8px;background:rgba(255,255,255,.3);transition:width .3s,background .3s}
+.dots i.on{width:24px;background:#fff}
+.swipe{text-align:center;font-size:14px;color:rgba(255,255,255,.6);margin-top:8px}
+
+/* pairs with circle photos */
+.pair{display:flex;align-items:center;background:#fff;border-radius:120px 22px 22px 120px;margin-top:16px;padding:12px 12px 12px 16px;gap:16px;box-shadow:0 6px 20px rgba(61,74,51,.06)}
+.pair .ph{flex:none;width:118px;height:118px;border-radius:50%;background:var(--img) var(--pos,50% 50%)/cover;box-shadow:0 0 0 4px var(--cream),0 0 0 6px var(--olive);transform:scale(.4) rotate(-40deg);opacity:0;transition:transform .9s cubic-bezier(.3,1.4,.5,1) .15s,opacity .5s .15s}
+.pair.shown .ph{transform:none;opacity:1}
+.pair .tx p{font-size:16px;color:var(--soft);margin-top:4px;line-height:1.45}
+
+/* track */
+.track{position:relative;margin-top:10px}
+.track:before,.track .fill{content:"";position:absolute;right:37px;top:20px;bottom:20px;width:4px;border-radius:4px;background:var(--line)}
+.track .fill{background:var(--olive);bottom:auto;height:0;transition:height .2s linear}
+.stage{display:flex;gap:14px;align-items:center;padding:12px 0;position:relative}
+.snum{flex:none;width:78px;background:var(--olive);color:#fff;border-radius:16px;text-align:center;font:700 20px/1.2 Rubik;padding:8px 0;direction:ltr;box-shadow:0 0 0 5px var(--cream);position:relative;z-index:1}
+.snum small{display:block;font:400 12px Rubik;opacity:.85}
+.stage b{display:block;font-size:18px}
+.stage span{font-size:15px;color:var(--soft);line-height:1.4;display:block}
+
+/* chat */
+.chat{background:var(--chat) radial-gradient(rgba(90,110,75,.10) 1.5px,transparent 2px) 0 0/24px 24px}
+.msg{display:flex;flex-direction:column;margin-top:16px;max-width:88%}
+.msg.r{align-items:flex-start}
+.msg.l{align-items:flex-end;margin-right:auto}
+.who{font:700 14px Rubik;color:var(--olive);margin:0 10px 4px}
+.who span{font-weight:400;color:var(--soft)}
+.bub{font-size:16px;line-height:1.5;color:#222;padding:11px 16px;border-radius:18px;box-shadow:0 1px 2px rgba(0,0,0,.08);position:relative}
+.msg.r .bub{background:#fff;border-top-right-radius:5px}
+.msg.l .bub{background:#DCEBC9;border-top-left-radius:5px}
+.bub .txt{display:none}
+.bub .typing{display:inline-flex;gap:4px;padding:4px 2px}
+.bub .typing i{width:7px;height:7px;border-radius:50%;background:#9AA68F;animation:dot 1s infinite}
+.bub .typing i:nth-child(2){animation-delay:.15s}.bub .typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.msg.typed .typing{display:none}.msg.typed .txt{display:inline;animation:pop .35s}
+
+.bio{display:flex;gap:18px;align-items:center}
+.bio img{flex:none;width:120px;height:120px;object-fit:cover;border-radius:50%;box-shadow:0 0 0 4px var(--cream),0 0 0 6px var(--olive)}
+
+details{background:#fff;border-radius:18px;margin-top:10px;overflow:hidden;transition:box-shadow .2s}
+details[open]{box-shadow:0 6px 18px rgba(61,74,51,.08)}
+summary{list-style:none;cursor:pointer;padding:15px 18px 15px 46px;font:700 17px/1.35 Rubik;color:var(--olive);position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;left:18px;top:50%;transform:translateY(-50%);font:400 26px Rubik;transition:transform .25s}
+details[open] summary:after{transform:translateY(-50%) rotate(45deg)}
+details p{padding:0 18px 16px;font-size:16px;line-height:1.55;animation:pop .3s}
+.qgroup{font:700 15px Rubik;color:var(--soft);margin:22px 0 2px}
+
+.offer .trial{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.offer .trial .d{text-align:center;flex:none;background:rgba(255,255,255,.12);border-radius:18px;padding:10px 14px}
+.offer .trial .d b{display:block;font:800 40px/1 Rubik}
+.price{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:22px;padding:18px 20px;margin-top:12px;gap:12px}
+.price .p{text-align:center;flex:none}
+.price .p b{display:block;font:800 30px Rubik;color:var(--olive)}
+.small{font-size:14px;color:var(--soft);margin-top:10px}
+
+/* form */
+.formcard{position:relative;background:#fff;border-radius:26px;padding:24px 20px;box-shadow:0 10px 30px rgba(61,74,51,.1)}
+.steps-bar{display:flex;gap:6px;margin:4px 0 18px}
+.steps-bar i{flex:1;height:6px;border-radius:6px;background:var(--line);position:relative;overflow:hidden}
+.steps-bar i:after{content:"";position:absolute;inset:0;background:var(--olive);transform:scaleX(0);transform-origin:right;transition:transform .45s ease}
+.steps-bar i.on:after{transform:none}
+.step{display:none}
+.step.on{display:block;animation:slide .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes slide{from{opacity:0;transform:translateX(-24px)}}
+label.f{display:block;font:500 16px Rubik;margin-top:14px}
+label.f small{color:var(--soft);font-weight:400}
+.in{width:100%;margin-top:6px;border:2px solid var(--line);border-radius:14px;padding:13px 14px;font:400 17px Rubik;color:var(--deep);background:var(--cream);transition:border-color .2s,background .2s}
+.in:focus{outline:0;border-color:var(--olive);background:#fff}
+.in.bad{border-color:#B5523B;animation:shake .35s}
+@keyframes shake{25%{transform:translateX(6px)}50%{transform:translateX(-6px)}75%{transform:translateX(3px)}}
+.err{color:#B5523B;font-size:14px;margin-top:4px;display:none}
+.err.on{display:block}
+.radio{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.radio label{display:flex;gap:10px;align-items:center;border:2px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;font-size:16px;transition:border-color .2s,background .2s}
+.radio label:has(input:checked){border-color:var(--olive);background:var(--cream)}
+.radio input{accent-color:var(--olive);width:18px;height:18px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14px;color:var(--soft);line-height:1.45}
+.consent input{accent-color:var(--olive);width:20px;height:20px;flex:none;margin-top:1px}
+.nav{display:flex;gap:10px}
+.nav .btn{margin-top:20px}
+.nav .back{flex:0 0 32%}
+.hp{position:absolute;top:0;right:0;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden;border:0;padding:0}
+.thanks{display:none;text-align:center}
+.thanks.on{display:block;animation:pop .5s}
+.thanks .ok{width:80px;height:80px;border-radius:50%;background:var(--olive);margin:0 auto 12px;display:flex;align-items:center;justify-content:center;animation:badgeIn .7s cubic-bezier(.3,1.5,.5,1)}
+.thanks .ok path{stroke-dasharray:30;stroke-dashoffset:30;animation:draw .5s .45s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.thanks .btn{margin-top:10px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:70}
+
+.final{position:relative;color:#fff;text-align:center;padding:60px 0 120px;overflow:hidden;background:var(--olive)}
+.final:before{content:"";position:absolute;inset:0;background:url(../img/f-firecircle.jpg) 50% 60%/cover;opacity:.16}
+.final .wrap{position:relative}
+.final .sign{width:190px;height:190px;border-radius:50%;object-fit:cover;margin:0 auto 18px;box-shadow:0 0 0 6px rgba(255,255,255,.9);animation:float 5s ease-in-out infinite}
+.final h2{color:#fff}
+.final .btn{background:#fff;color:var(--olive);box-shadow:0 4px 0 var(--deep)}
+footer{text-align:center;padding:26px 0 110px;font-size:14px;color:var(--soft)}
+footer img{width:130px;margin:0 auto 8px}
+
+.sticky{position:fixed;bottom:0;left:0;right:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(248,242,233,.96) 30%);transform:translateY(110%);transition:transform .35s ease}
+.sticky.on{transform:none}
+.sticky .btn{margin:0 auto;max-width:520px}
+
+
+/* illustrations */
+.doodle{position:absolute;width:var(--s,64px);height:var(--s,64px);z-index:2;pointer-events:none;animation:sway 5s ease-in-out infinite;transform-origin:50% 90%}
+.doodle *{fill:none;stroke:var(--dc,#5A6E4B);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.doodle .acc{fill:var(--ac,#C8323A);stroke:none;opacity:.9}
+.doodle path,.doodle circle{stroke-dasharray:300;stroke-dashoffset:300}
+.doodle.shown path,.doodle.shown circle{animation:dd 1.8s ease forwards}
+@keyframes dd{to{stroke-dashoffset:0}}
+@keyframes sway{50%{transform:rotate(6deg)}}
+.wrap{position:relative}
+/* moments: polaroids */
+.moments h2{text-align:center}
+.moments .lead2{text-align:center;color:var(--soft);margin-bottom:8px}
+.polas{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin-top:22px}
+.pola{background:#fff;padding:9px 9px 12px;border-radius:6px;box-shadow:0 10px 24px rgba(61,74,51,.16);transform:rotate(var(--r));position:relative;transition:transform .35s}
+.pola:hover{transform:rotate(0) scale(1.04);z-index:3}
+.pola:before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:22px;margin-left:-35px;background:rgba(233,220,198,.85);transform:rotate(calc(var(--r) * -1.5))}
+.pola img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:var(--pos,50% 50%);border-radius:3px}
+.pola figcaption{font:500 15px/1.3 Rubik;color:var(--deep);text-align:center;margin-top:8px}
+.pola.rv{transform:translateY(30px) rotate(0)}.pola.rv.shown{transform:rotate(var(--r))}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.8,.2,1)}
+.rv.shown{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.h1 .w{opacity:1;transform:none}.pair .ph{opacity:1;transform:none}.slides .ph:first-child{opacity:1}.doodle path,.doodle circle{stroke-dashoffset:0}}
+@media (min-width:760px){body{font-size:19px}.band{height:400px}.pair .ph{width:150px;height:150px}}
+</style>
+<noscript><style>.doodle path,.doodle circle{stroke-dashoffset:0}.rv{opacity:1;transform:none}.h1 .w{opacity:1;transform:none}.pair .ph{opacity:1;transform:none}.msg .txt{display:inline}.msg .typing{display:none!important}</style></noscript>
+</head>
+<body>
+<div id="prog"></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="band slides" id="slides">
+    <div class="ph on" style="--img:url(../img/f-saj.jpg);--pos:50% 80%"></div>
+    <div class="ph" style="--img:url(../img/nz-7191.jpg);--pos:50% 60%"></div>
+    <div class="ph" style="--img:url(../img/f-lighting.jpg);--pos:50% 70%"></div>
+    <div class="ph" style="--img:url(../img/cushions-4062.jpg);--pos:50% 60%"></div>
+    <img class="logo" src="../img/logo-white.png" alt="SKILLZ בית הספר לכישורי חיים">
+    <div class="ticker" id="ticker" aria-hidden="true"></div>
+    <div class="badge"><span>מפגש ניסיון<br>ללא עלות</span><b class="ltr">21.12</b><span>יום שני</span></div>
+    <svg class="wave" viewBox="0 0 1240 100" preserveAspectRatio="none"><path d="M0 60 C 220 0, 420 110, 640 55 C 860 0, 1040 90, 1240 40 L1240 100 L0 100 Z" fill="#F8F2E9"/></svg>
+  </div>
+  <div class="wrap">
+    <h1 class="h1" id="h1">להעז לנסות.<br>להתמודד כשקשה.<br>להרגיש שייך.</h1>
+    <p class="sub rv"><b>קבוצת כישורים חברתיים בטבע · SKILLZ</b><br>אחר הצהריים, פעם בשבוע, לילדים ולילדות בגילאי <span class="ltr">7–12</span></p>
+    <div class="facts rv d1"><span>חוות טבע האדם, ניר צבי</span><span>ימי שני <span class="ltr">16:30–18:00</span></span><span>12 מפגשים של שעה וחצי</span><span>קבוצה קטנה וקבועה</span></div>
+    <div class="count rv d2" id="count" aria-live="polite"></div>
+    <a class="btn rv d3" href="#form">אני רוצה להגיע למפגש הניסיון <span class="arr">←</span></a>
+  </div>
+</header>
+
+<!-- QUIZ -->
+<section>
+  <div class="wrap">
+    <div class="quiz rv">
+      <h2 style="font-size:clamp(24px,5.8vw,32px)">מה הכי מוכר לך אצל הילד או הילדה שלך?</h2>
+      <p class="soft" style="font-size:16px">אפשר לבחור כמה. לכל בחירה אספר לך מה מתרגלים אצלנו בדיוק בשביל זה.</p>
+      <div class="opts" id="opts"></div>
+      <div id="answers"></div>
+      <p class="hint soft" id="qhint" hidden>מה שבחרת יצורף לטופס, כדי שאדע עוד לפני שנדבר.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<div class="band"><div class="ph px" style="--img:url(../img/f-dome-field.jpg);--pos:50% 47%"></div><svg class="wave" viewBox="0 0 1240 100" preserveAspectRatio="none"><path d="M0 60 C 220 0, 420 110, 640 55 C 860 0, 1040 90, 1240 40 L1240 100 L0 100 Z" fill="#F8F2E9"/></svg></div>
+<section style="padding-top:20px">
+  <div class="wrap">
+    <svg class="doodle" viewBox="0 0 64 64" style="left:6px;top:-8px;--s:58px"><path d="M8 56 C8 26 30 8 58 6 C58 34 38 56 8 56 Z"/><path d="M8 56 L44 20"/><path d="M22 42 L20 30 M30 34 L34 24 M36 28 L44 30"/></svg><h2 class="rv">את מכירה את הרגעים האלה?</h2>
+    <ul class="list">
+      <li class="rv"><b>היא חוזרת הביתה ושותקת.</b> ורק בערב, במקלחת, זה יוצא: "אף אחת לא רצתה לשחק איתי בהפסקה."</li>
+      <li class="rv"><b>משהו לא מצליח לו,</b> והדף נקרע, המשחק עף, ונשאר רק "אני לא יודע לעשות כלום".</li>
+      <li class="rv"><b>היא מסכימה לכל מה שהחברות אומרות,</b> גם כשרואים עליה שהיא בכלל לא רוצה.</li>
+      <li class="rv"><b>על הריב בכיתה</b> את שומעת מאמא אחרת, ולא ממנו.</li>
+      <li class="rv"><b>ובסוף היום נשאר המסך,</b> כי שם לא צריך להתמודד עם אף אחד.</li>
+    </ul>
+    <div class="box rv">ואת? את מסבירה, מעודדת, מארגנת מפגשים עם חברים, מדברת עם המורה. <b>ועדיין מרגישה שמשהו לא נתפס.</b></div>
+    <div class="olive rv"><h3>זו לא אשמה שלך. וגם לא של הילדים.</h3>כישורים חברתיים לא לומדים מהסבר. לומדים אותם כמו לרכוב על אופניים: בתרגול, עם מבוגר שמחזיק מאחור ויודע מתי להרפות. רק שהיום כמעט אין לילדים איפה לתרגל. <b>בכיתה יושבים. בחוג מקשיבים. בבית מסך.</b></div>
+  </div>
+</section>
+
+<!-- THE DOME -->
+<section class="dome">
+  <div class="wrap">
+    <div class="kicker rv"><i></i>המקום שלנו בניר צבי</div>
+    <h2 class="rv">הדום הגדול והכריות האדומות</h2>
+    <p class="lead rv">בחוות טבע האדם יש לנו דום גדול, ובתוכו מעגל של כריות אדומות. שם יושבים יחד, משחקים, מדברים ומתכננים. ומשם יוצאים החוצה: למדורה, לבישול, לבנייה ולמשימות.</p>
+  </div>
+  <div class="reel" id="reel">
+    <figure class="wide" style="--r:-1.5deg"><img src="../img/nz-7191.jpg" alt="מעגל ילדים על הכריות האדומות בדום" loading="lazy"><figcaption>מפגש בקבוצה, במעגל בדום</figcaption></figure>
+    <figure style="--r:1.5deg"><img src="../img/r-fire.jpg" alt="ידיים מדליקות מדורה" loading="lazy"><figcaption>מדליקים מדורה</figcaption></figure>
+    <figure class="wide" style="--r:-1deg"><img src="../img/r-cook.jpg" alt="ידיים חותכות ירקות" loading="lazy"><figcaption>מבשלים יחד</figcaption></figure>
+    <figure class="wide" style="--r:1deg"><img src="../img/r-game.jpg" alt="משחק משותף על הכריות האדומות" loading="lazy"><figcaption>משחקים יחד על הכריות</figcaption></figure>
+    <figure style="--r:-1.5deg"><img src="../img/smile-marsh.jpg" alt="ילדה מחייכת עם שיפודי מרשמלו" loading="lazy" style="--pos:50% 35%"><figcaption>מה שהכנו בעצמנו</figcaption></figure>
+    <figure style="--r:1.5deg"><img src="../img/r-saj.jpg" alt="אופים פיתות על הסאג'" loading="lazy"><figcaption>אופים פיתות על הסאג'</figcaption></figure>
+    <figure style="--r:-1deg"><img src="../img/r-pan.jpg" alt="מטגנים במחבת" loading="lazy" style="--pos:40% 50%"><figcaption>מכינים ארוחה משותפת</figcaption></figure>
+    <figure style="--r:1deg"><img src="../img/r-string-girl.jpg" alt="ילדה מחייכת ומחזיקה חוט" loading="lazy" style="--pos:50% 30%"><figcaption>הצלחתי!</figcaption></figure>
+  </div>
+  <div class="dots" id="dots"></div>
+  <p class="swipe">החליקו לצדדים ←</p>
+</section>
+
+<!-- WHAT -->
+<section>
+  <div class="wrap">
+    <h2 class="rv">אז בניתי להם מגרש אימונים.<br>לא עוד חוג, ולא קבוצה טיפולית.</h2>
+    <p class="rv">ילדים לא לומדים להסתדר עם אחרים מהסבר. הם לומדים את זה כשהם צריכים לבנות משהו יחד, להתחלק בתפקידים, להתווכח, להיעלב, ולמצוא דרך להמשיך. אצלנו זה קורה בטבע, במשימות אמיתיות, ואני לידם ברגעים שבהם קשה.</p>
+    <div class="pair rv"><div class="ph" style="--img:url(../img/f-rug.jpg);--pos:50% 65%"></div><div class="tx"><h3>לפרש נכון סיטואציות חברתיות</h3><p>מה באמת קרה? למה התכוונו? איך אפשר להגיב אחרת?</p></div></div>
+    <div class="pair rv"><div class="ph" style="--img:url(../img/f-bread.jpg);--pos:50% 60%"></div><div class="tx"><h3>ליצור קשר ולשתף פעולה</h3><p>להצטרף, להציע, להקשיב, ולמצוא פתרון יחד כשיש מחלוקת.</p></div></div>
+    <div class="pair rv"><div class="ph" style="--img:url(../img/f-hammer.jpg)"></div><div class="tx"><h3>להתמודד כשמשהו לא מצליח</h3><p>לעצור, להירגע ולנסות שוב, גם כשמשהו לא מצליח בפעם הראשונה.</p></div></div>
+    <div class="pair rv"><div class="ph" style="--img:url(../img/f-lighting.jpg);--pos:50% 70%"></div><div class="tx"><h3>ביטחון עצמי וסנטר פנימי</h3><p>לסמוך על עצמי, לעמוד על שלי בכבוד, ולבחור ולקחת אחריות.</p></div></div>
+  </div>
+</section>
+
+<!-- MOMENTS -->
+<section class="moments" style="padding-top:10px">
+  <div class="wrap">
+    <svg class="doodle" viewBox="0 0 64 64" style="right:6px;top:-20px;--s:62px"><path d="M30 26 L12 56"/><path d="M22 10 L46 24 L40 34 L16 20 Z"/><path d="M46 24 L54 22"/><path d="M50 44 l4 -4 M54 50 l6 -1 M46 52 l1 6"/></svg><svg class="doodle" viewBox="0 0 64 64" style="left:6px;top:-12px;--s:58px"><path d="M10 30 H54 L50 52 H14 Z"/><path d="M6 30 H58"/><path d="M24 22 C22 16 28 14 26 8 M34 22 C32 16 38 14 36 8"/></svg>
+    <h2 class="rv">ככה זה נראה אצלנו</h2>
+    <p class="lead2 rv">מה שהידיים עושות, והתחושה שנשארת אחרי.</p>
+    <div class="polas">
+      <figure class="pola rv" style="--r:-3deg"><img src="../img/hammer-girl.jpg" alt="ילדה עובדת עם פטיש" loading="lazy" style="--pos:50% 45%"><figcaption>תחושת מסוגלות</figcaption></figure>
+      <figure class="pola rv d1" style="--r:2.5deg"><img src="../img/r-dough.jpg" alt="ידיים לשות בצק" loading="lazy"><figcaption>תחושת העצמה</figcaption></figure>
+      <figure class="pola rv d2" style="--r:2deg"><img src="../img/hammers-deck.jpg" alt="ילדים עובדים עם פטישים" loading="lazy"><figcaption>שייכות ועבודת צוות</figcaption></figure>
+      <figure class="pola rv d3" style="--r:-2.5deg"><img src="../img/r-tie.jpg" alt="ידיים קושרות מקלות" loading="lazy"><figcaption>סבלנות והתמדה</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- TRACK -->
+<section style="padding-top:10px">
+  <div class="wrap">
+    <svg class="doodle" viewBox="0 0 64 64" style="left:4px;top:-14px;--s:60px"><circle cx="32" cy="32" r="11"/><path d="M32 6 V14 M32 50 V58 M6 32 H14 M50 32 H58 M13 13 L19 19 M45 45 L51 51 M51 13 L45 19 M19 45 L13 51"/></svg><h2 class="rv">המסלול: 12 מפגשים</h2>
+    <p class="soft rv">כל מפגש שעה וחצי, באותה קבוצה קבועה, שבוע אחרי שבוע</p>
+    <div class="track" id="track"><div class="fill" id="fill"></div>
+      <div class="stage rv"><div class="snum">1–3<small>מפגשים</small></div><div><b>שייכות וכישורים חברתיים</b><span>מכירים, בונים הסכמים, ולומדים לקרוא את מה שקורה בקבוצה</span></div></div>
+      <div class="stage rv"><div class="snum">4–6<small>מפגשים</small></div><div><b>הקול שלי</b><span>לעמוד על שלי בכבוד, ולבחור במה להתמקד</span></div></div>
+      <div class="stage rv"><div class="snum">7–9<small>מפגשים</small></div><div><b>כשקשה</b><span>כעס ותסכול, חשיבה גמישה, ולנסות שוב</span></div></div>
+      <div class="stage rv"><div class="snum">10–12<small>מפגשים</small></div><div><b>אחריות ועצמאות</b><span>משימה קבוצתית גדולה, ומפגש סיכום סביב המדורה</span></div></div>
+    </div>
+    <a class="btn rv" href="#form">אני רוצה להגיע למפגש הניסיון <span class="arr">←</span></a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="chat">
+  <div class="wrap">
+    <h2 class="rv">הורים מספרים</h2>
+    <div class="msg r"><div class="who">אמא <span>· מתוך סדנאות SKILLZ</span></div><div class="bub"><span class="typing"><i></i><i></i><i></i></span><span class="txt">תקשיבי, לא להאמין – הוא הגיע אלייך היום. הייתי כולי בחששות שהוא לא ירצה לבוא יותר, כי כל דבר משעמם אותו. שאלתי אותו איך היה: 'זה לא עוד חוג, זו סדנה של עשייה ופעילות.' הוא כבר מחכה ליום שני 🫶</span></div></div>
+    <div class="msg l"><div class="who">אמא <span>· מתוך סדנאות SKILLZ</span></div><div class="bub"><span class="typing"><i></i><i></i><i></i></span><span class="txt">אני ממש מרגישה שיש ילד של לפני ואחרי. הוא היום הרבה יותר סבלני, מצליח להתמודד טוב יותר עם סיטואציות חברתיות מורכבות, הוא קשוב לאחיו, עוזר לו ומלמד אותו. נפלא לראות את זה 🫶</span></div></div>
+    <div class="msg r"><div class="who">אמא <span>· מתוך סדנאות SKILLZ</span></div><div class="bub"><span class="typing"><i></i><i></i><i></i></span><span class="txt">אני יודעת שזה נשמע מטורף אבל אני מרגישה שמשהו זז אצלו. אתמול והיום הוא יותר עצמאי, פחות נמנע ויותר משתף פעולה. בא לי שתעבירי את הפעילות הזאת בכל בית ספר ❤️</span></div></div>
+    <div class="msg l"><div class="who">אמא <span>· מתוך סדנאות SKILLZ</span></div><div class="bub"><span class="typing"><i></i><i></i><i></i></span><span class="txt">היא עברה ועוברת אצלך תהליך מטורף – החיבור לטבע, מציאת הכוחות הפנימיים, התשוקה לחוות חוויות. ילד צריך לפעמים מבוגר נוסף, חוץ מההורים, שיאמין בו ויראה לו את הדרך פנימה, וזכינו בך ממש ❤️</span></div></div>
+  </div>
+</section>
+
+<!-- BIO -->
+<section>
+  <div class="wrap">
+    <div class="bio rv"><img src="../img/neta.jpg" alt="נטע רביבו"><div><h2 style="font-size:28px;margin-bottom:6px">אני נטע רביבו</h2><p style="font-size:16px;line-height:1.5">יותר מ־20 שנה אני עובדת עם ילדים, עם הכשרה בחינוך מונטסורי, ואני מאמנת מוסמכת לילדים ולנוער. את הקבוצות אני מנחה בעצמי.</p></div></div>
+    <div class="olive rv" style="text-align:center;font:700 20px/1.4 Rubik">אני מאמינה בנוכחות של מבוגר לצד ההתמודדות, לא במקומה.</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<div class="band" style="height:260px"><div class="ph px" style="--img:url(../img/f-bread.jpg);--pos:50% 72%"></div><svg class="wave" viewBox="0 0 1240 100" preserveAspectRatio="none"><path d="M0 60 C 220 0, 420 110, 640 55 C 860 0, 1040 90, 1240 40 L1240 100 L0 100 Z" fill="#F8F2E9"/></svg></div>
+<section style="padding-top:16px">
+  <div class="wrap">
+    <svg class="doodle" viewBox="0 0 64 64" style="left:6px;top:-6px;--s:52px"><path class="acc" d="M32 54 C14 42 6 32 10 20 C14 10 27 10 32 20 C37 10 50 10 54 20 C58 32 50 42 32 54 Z" style="opacity:.25"/><path d="M32 54 C14 42 6 32 10 20 C14 10 27 10 32 20 C37 10 50 10 54 20 C58 32 50 42 32 54 Z"/></svg><h2 class="rv">שאלות שהורים שואלים</h2>
+    <div class="qgroup">על הקבוצה</div>
+    <details><summary>צריך אבחון או בעיה חברתית כדי להצטרף?</summary><p>לא. גם ילדים מוקפי חברים צריכים ללמוד להתמודד עם "לא", להתפשר, להביע דעה ולנהל קונפליקט. כאן לא מחפשים מה "לא בסדר", אלא נותנים לכל ילד וילדה מקום לתרגל.</p></details>
+    <details><summary>זו קבוצה טיפולית?</summary><p>לא. זו קבוצה חינוכית לכישורים חברתיים וכישורי חיים, ולא תחליף לטיפול כשיש בו צורך. אם אחשוב שזה לא הדבר הנכון לילד או לילדה שלכם, אגיד לכם.</p></details>
+    <details><summary>בני 7 ובני 12 באותה קבוצה?</summary><p>כן, ובכוונה. זה עיקרון מרכזי בחינוך המונטסורי: בקבוצה רב־גילאית הגדולים לומדים לעזור, להסביר ולהוביל, ותוך כדי מחזקים את מה שהם יודעים. הצעירים לומדים מהתבוננות בגדולים ומקבלים השראה. במקום תחרות בין בני אותו גיל נוצרת קהילה שבה לכל אחד יש תפקיד, בדיוק כמו בחיים עצמם.</p></details>
+    <details><summary>במה זה שונה מחוג?</summary><p>בחוג לומדים תחום. כאן מתרגלים את עצמנו מול אחרים: לבקש, לוותר, לעמוד על שלנו ולפתור ריב, בזמן אמת ועם מבוגר לצדנו.</p></details>
+    <details><summary>הילדה שלי ביישנית ולא מכירה אף אחד</summary><p>דווקא שם מתחיל משהו מעניין: להגיע למקום חדש, למצוא חברה או חבר אחד ולנסות להצטרף. אני לא מצפה שאף אחד ירגיש בבית בדקה הראשונה, ואני מלווה את הילדים בזה.</p></details>
+    <details><summary>תוך כמה זמן אראה שינוי?</summary><p>אני לא מבטיחה שינוי בזמן מסוים. כל ילד וכל ילדה מתקדמים בקצב שלהם. מה שכן, בכל שבוע יש הזדמנויות אמיתיות לתרגל.</p></details>
+    <div class="qgroup">שאלות מעשיות</div>
+    <details><summary>איך אדע מה קרה במפגש?</summary><p>בסוף כל מפגש ההורים מקבלים ממני סיכום: על מה עבדנו, על מה שוחחנו, ותמונות מהמפגש.</p></details>
+    <details><summary>ומה אם מפספסים מפגש?</summary><p>אפשר להשלים בקבוצה מקבילה באחד המקומות האחרים, אם יש קבוצה שרצה באותה תקופה.</p></details>
+    <details><summary>ואם הילד או הילדה לא ירצו להמשיך?</summary><p>אחרי שני מפגשים כבר אין אפשרות להחזר. חשוב לי להסביר למה: חלק מהתהליך שאנחנו עובדים עליו הוא עקביות, התחייבות והמשכיות. מי שנשארים גם כשפחות בא להם, מתרגלים בדיוק את מה שהקבוצה בנויה עליו.</p></details>
+    <details><summary>ומה אם יורד גשם או קר?</summary><p>בחוות טבע האדם יש מרחב מקורה ומחומם לימי החורף, כך שהמפגש מתקיים גם כשמזג האוויר פחות נעים.</p></details>
+    <details><summary>מה צריך להביא?</summary><p>רק בקבוק מים. אין צורך בציוד מיוחד.</p></details>
+    <details><summary>יש החזרים מביטוח?</summary><p>לא. התוכנית פרטית, ולכן אין עליה החזרים מביטוחים.</p></details>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="offer" style="padding-top:10px">
+  <div class="wrap">
+    <div class="olive trial rv">
+      <div><h3>מפגש ניסיון ללא עלות</h3><span style="font-size:16px;line-height:1.45;display:block">בואו להכיר את המקום, את הקבוצה ואותי, לפני שמחליטים. זה המפגש הראשון מתוך ה־12, וממשיכים משם, שבוע אחרי שבוע.</span></div>
+      <div class="d"><span style="font-size:14px">יום שני</span><b class="ltr">21.12</b><span class="ltr" style="font-size:14px">16:30–18:00</span></div>
+    </div>
+    <div class="price rv"><div><b style="font-size:19px">חוות טבע האדם, ניר צבי</b><div class="soft" style="font-size:15px">ימי שני <span class="ltr">16:30–18:00</span> · פתיחה <span class="ltr">21.12.2026</span></div></div><div class="p"><b><span class="ltr">2,555</span> ₪</b><span class="soft" style="font-size:14px">12 מפגשים</span></div></div>
+    <p class="small">12 מפגשים של שעה וחצי · גילאי <span class="ltr">7–12</span> · קבוצה קטנה וקבועה · פתיחת הקבוצה מותנית במספר הנרשמים</p>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="form" style="padding-top:10px">
+  <div class="wrap">
+    <svg class="doodle" viewBox="0 0 64 64" style="left:2px;top:-18px;--s:64px"><path class="acc" d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M12 56 L52 46 M12 46 L52 56"/></svg><h2 class="rv">שריינו מקום למפגש הניסיון</h2>
+    <p class="soft rv" style="margin-bottom:16px">דקה אחת, שלושה שלבים קצרים. אחרי זה אחזור אליכם בעצמי.</p>
+    <div class="formcard rv">
+      <form id="reg" novalidate>
+        <div class="steps-bar"><i class="on"></i><i></i><i></i></div>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="step on" data-step="1">
+          <h3>קודם כול, הפרטים שלך</h3>
+          <label class="f">שם מלא<input class="in" name="parent" autocomplete="name" required></label>
+          <div class="err" data-for="parent">רק שם, כדי שאדע איך לפנות אליך</div>
+          <label class="f">טלפון נייד<input class="in" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05X-XXXXXXX" dir="ltr" style="text-align:right" required></label>
+          <div class="err" data-for="phone">נראה שחסרה ספרה. מספר נייד הוא 10 ספרות, למשל 0541234567</div>
+          <label class="f">מייל <small>(לא חובה)</small><input class="in" name="email" type="email" inputmode="email" autocomplete="email" dir="ltr" style="text-align:right"></label>
+          <div class="err" data-for="email">כתובת המייל לא נראית תקינה</div>
+          <div class="nav"><button type="button" class="btn next">המשך</button></div>
+        </div>
+
+        <div class="step" data-step="2">
+          <h3>ספרו לי על הילד או הילדה</h3>
+          <label class="f">שם<input class="in" name="child" required></label>
+          <div class="err" data-for="child">איך קוראים לו או לה?</div>
+          <label class="f">גיל<select class="in" name="age" required><option value="">בחרו גיל</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+          <div class="err" data-for="age">בחרו גיל</div>
+          <label class="f">בית ספר וכיתה <small>(לא חובה)</small><input class="in" name="school"></label>
+          <div class="nav"><button type="button" class="btn light back">חזרה</button><button type="button" class="btn next">המשך</button></div>
+        </div>
+
+        <div class="step" data-step="3">
+          <h3>ועוד שתי שאלות קטנות</h3>
+          <label class="f" style="margin-top:10px">מה הכי מוכר לכם? <small>(לא חובה, אפשר כמה)</small></label>
+          <div class="opts" id="opts2"></div>
+          <label class="f">מגיעים למפגש הניסיון ביום שני <span class="ltr">21.12</span>?</label>
+          <div class="radio">
+            <label><input type="radio" name="trial" value="כן, נגיע" checked> כן, נגיע</label>
+            <label><input type="radio" name="trial" value="יש לי שאלה קודם"> יש לי שאלה קודם</label>
+          </div>
+          <label class="f">משהו שחשוב לכם שאדע? <small>(לא חובה)</small><textarea class="in" name="note" rows="3"></textarea></label>
+          <label class="consent"><input type="checkbox" name="consent" value="כן"> אשמח לקבל מנטע עדכונים ותכנים על SKILLZ בוואטסאפ ובמייל. אפשר להסיר בכל רגע.</label>
+          <div class="nav"><button type="button" class="btn light back">חזרה</button><button type="submit" class="btn" id="send">שריינו לי מקום</button></div>
+          <div class="err" id="senderr"></div>
+        </div>
+      </form>
+
+      <div class="thanks" id="thanks">
+        <div class="ok"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h2 style="font-size:28px">תודה, <span id="tname"></span>!</h2>
+        <p id="tmsg">קיבלתי את הפרטים, ואחזור אליכם בקרוב. בינתיים, כדאי לשמור את המפגש ביומן:</p>
+        <a class="btn" id="wasend" target="_blank" rel="noopener" hidden>שליחת הפרטים לנטע בוואטסאפ</a>
+        <a class="btn" id="gcal" target="_blank" rel="noopener">הוסיפו ליומן Google</a>
+        <a class="btn light" id="ics" download="SKILLZ-ניר-צבי-21.12.ics">הוסיפו ליומן באייפון</a>
+        <a class="btn light" id="waze" target="_blank" rel="noopener">ניווט לחווה בוויז</a>
+        <a class="btn light" id="wa" target="_blank" rel="noopener">שאלה? כתבו לי בוואטסאפ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <svg class="doodle" viewBox="0 0 64 64" style="right:8%;top:10px;--s:54px;--dc:#fff"><path d="M8 56 C8 26 30 8 58 6 C58 34 38 56 8 56 Z"/><path d="M8 56 L44 20"/><path d="M22 42 L20 30 M30 34 L34 24 M36 28 L44 30"/></svg><svg class="doodle" viewBox="0 0 64 64" style="left:8%;top:60px;--s:58px;--dc:#fff;--ac:#F4C9B5"><path class="acc" d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M32 46 C24 44 22 36 27 30 C27 35 30 36 31 35 C29 29 33 22 38 18 C37 26 44 30 42 38 C41 43 37 46 32 46 Z"/><path d="M12 56 L52 46 M12 46 L52 56"/></svg><img class="sign rv" src="../img/f-sign-crop.jpg" alt="שלט בחווה: כל יום הוא הזדמנות חדשה">
+    <h2 class="rv">בואו נחזיר לילדים<br>את הניצוץ בעיניים.</h2>
+    <a class="btn rv" href="#form">אני רוצה להגיע למפגש הניסיון <span class="arr">←</span></a>
+    <a class="btn light rv" style="background:transparent;color:#fff;border-color:#fff" href="https://wa.me/972545622733?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%98%D7%A2%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%94%D7%A7%D7%91%D7%95%D7%A6%D7%94%20%D7%91%D7%A0%D7%99%D7%A8%20%D7%A6%D7%91%D7%99" target="_blank" rel="noopener">לשיחה איתי בוואטסאפ · <span class="ltr">054-5622733</span></a>
+  </div>
+</section>
+<footer><img src="../img/logo-h.png" alt="SKILLZ"><a href="https://www.instagram.com/skillz.kids/" target="_blank" rel="noopener">@skillz.kids</a> · נטע רביבו · SKILLZ בית הספר לכישורי חיים</footer>
+
+<div class="sticky" id="sticky"><a class="btn" href="#form" style="margin:0 auto">אני רוצה להגיע למפגש הניסיון</a></div>
+<canvas id="confetti"></canvas>
+
+<script>
+/* ===== הגדרות ===== */
+// אם מחברים גיליון גוגל: מדביקים כאן את הקישור של הסקריפט שמסתיים ב-/exec
+// כל עוד זה ריק, הפרטים נשלחים לנטע בוואטסאפ
+const SCRIPT_URL = "";
+const WA = "972545622733";
+const TRIAL = new Date("2026-12-21T16:30:00+02:00");
+const WAZE = "https://waze.com/ul?q=" + encodeURIComponent("חוות טבע האדם ניר צבי") + "&navigate=yes";
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ===== כותרת: מילה אחרי מילה ===== */
+(function(){
+  const h=document.getElementById("h1"); let i=0;
+  h.innerHTML=h.innerHTML.split("<br>").map(line=>line.split(" ").map(w=>'<span class="w" style="animation-delay:'+(0.35+0.11*(i++))+'s">'+w+'</span>').join(" ")).join("<br>");
+})();
+
+/* ===== תמונות מתחלפות בראש העמוד ===== */
+(function(){
+  const s=[...document.querySelectorAll("#slides .ph")]; let k=0;
+  if(!RM) setInterval(()=>{s[k].classList.remove("on");k=(k+1)%s.length;s[k].classList.add("on");},4800);
+})();
+
+/* ===== משפטים מתחלפים על התמונה ===== */
+(function(){
+  const lines=["מוותרת עוד לפני שניסתה?","מתעצבן כשמשהו לא מצליח לו?","תמיד אומרת כן, גם כשהיא לא רוצה?","נפגע מהר מחברים?","מתקשה למצוא את המקום שלה בקבוצה?"];
+  const t=document.getElementById("ticker"); let k=0;
+  function next(){t.innerHTML="<span>"+lines[k]+"</span>";k=(k+1)%lines.length;}
+  next(); if(!RM) setInterval(next,3200);
+})();
+
+/* ===== שאלון ===== */
+const PAINS = [
+  ["מוותרים עוד לפני שמנסים","כאן פוגשים משימות אמיתיות שקצת קשות: להדליק מדורה, לבנות, לתכנן. ואני לא עושה במקומם. ככה נבנית תחושת מסוגלות, מניסיון ולא ממחמאה."],
+  ["מתעצבנים כשמשהו לא מצליח","כשהמדורה לא נדלקת בפעם הראשונה, זה בדיוק הרגע. מתרגלים לעצור, להירגע ולנסות שוב, עם מבוגר לצדם."],
+  ["תמיד אומרים כן, גם כשלא רוצים","מתרגלים להגיד מה אני חושב או חושבת, להציע רעיון ולעמוד על שלי בכבוד, בקבוצה שבה מותר לא להסכים."],
+  ["נפגעים מהר מחברים","מפרקים יחד סיטואציות שקורות בקבוצה: מה באמת קרה? למה התכוונו? איך אפשר להגיב אחרת?"],
+  ["מתקשים למצוא את המקום בקבוצה","קבוצה קטנה וקבועה, תפקיד לכל אחד ואחת, ומשימות שאי אפשר לעשות לבד. ככה נבנית שייכות."],
+  ["חוזרים מבית הספר ונעלמים במסך","שעה וחצי בטבע, עם הידיים, עם ילדים אחרים ובלי מסך."]
+];
+const picked=new Set();
+function renderOpts(){
+  ["opts","opts2"].forEach(id=>{
+    const box=document.getElementById(id); box.innerHTML="";
+    PAINS.forEach(([t],i)=>{
+      const b=document.createElement("button"); b.type="button"; b.className="opt"; b.textContent=t;
+      b.setAttribute("aria-pressed",picked.has(i)); b.onclick=()=>{picked.has(i)?picked.delete(i):picked.add(i); renderOpts(); renderAns();};
+      box.appendChild(b);
+    });
+  });
+}
+function renderAns(){
+  const a=document.getElementById("answers"); a.innerHTML="";
+  [...picked].sort().forEach(i=>{const d=document.createElement("div");d.className="ans";d.innerHTML="<b>"+PAINS[i][0]+"?</b>"+PAINS[i][1];a.appendChild(d);});
+  document.getElementById("qhint").hidden=!picked.size;
+}
+renderOpts();
+
+/* ===== ספירה לאחור ===== */
+(function(){
+  const el=document.getElementById("count");
+  function tick(){
+    const ms=TRIAL-new Date();
+    if(ms<=0){el.style.display="none";return;}
+    const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60;
+    el.innerHTML='<div class="lbl">עד מפגש הניסיון נשארו:</div>'+[[d,"ימים"],[h,"שעות"],[m,"דקות"]].map(([n,l])=>'<div class="u"><b>'+n+'</b><small>'+l+'</small></div>').join("");
+  }
+  tick(); setInterval(tick,30000);
+})();
+
+/* ===== גלריית הדום ===== */
+(function(){
+  const reel=document.getElementById("reel"), figs=[...reel.children], dots=document.getElementById("dots");
+  figs.forEach(()=>dots.appendChild(document.createElement("i")));
+  function upd(){
+    const mid=reel.getBoundingClientRect().left+reel.clientWidth/2; let best=0,bd=1e9;
+    figs.forEach((f,i)=>{const r=f.getBoundingClientRect();const d=Math.abs(r.left+r.width/2-mid);if(d<bd){bd=d;best=i;}});
+    [...dots.children].forEach((d,i)=>d.classList.toggle("on",i===best));
+  }
+  reel.addEventListener("scroll",upd,{passive:true}); upd();
+  let touched=false; reel.addEventListener("pointerdown",()=>touched=true); reel.addEventListener("touchstart",()=>touched=true,{passive:true});
+  let k=0, vis=false;
+  new IntersectionObserver(([e])=>vis=e.isIntersecting,{threshold:.4}).observe(reel);
+  if(!RM) setInterval(()=>{if(touched||!vis)return;k=(k+1)%figs.length;figs[k].scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"});},3800);
+})();
+
+/* ===== טופס בשלבים ===== */
+const form=document.getElementById("reg");
+const steps=[...form.querySelectorAll(".step")];
+const bars=[...form.querySelectorAll(".steps-bar i")];
+let cur=0;
+function show(n){steps.forEach((s,i)=>s.classList.toggle("on",i===n));bars.forEach((b,i)=>b.classList.toggle("on",i<=n));cur=n;
+  form.closest(".formcard").scrollIntoView({behavior:"smooth",block:"start"});}
+function err(name,on){const e=form.querySelector('.err[data-for="'+name+'"]');const f=form.elements[name];if(e)e.classList.toggle("on",on);if(f){f.classList.remove("bad");if(on){void f.offsetWidth;f.classList.add("bad");}}return !on;}
+function cleanPhone(v){v=v.replace(/[^\d+]/g,"");if(v.startsWith("+972"))v="0"+v.slice(4);if(v.startsWith("972"))v="0"+v.slice(3);return v;}
+function valid(n){
+  const f=form.elements;let ok=true;
+  if(n===0){
+    ok=err("parent",f.parent.value.trim().length<2)&&ok;
+    ok=err("phone",!/^05\d{8}$/.test(cleanPhone(f.phone.value)))&&ok;
+    const em=f.email.value.trim(); ok=err("email",!!em&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))&&ok;
+  }
+  if(n===1){ok=err("child",f.child.value.trim().length<1)&&ok;ok=err("age",!f.age.value)&&ok;}
+  return ok;
+}
+form.querySelectorAll(".next").forEach(b=>b.onclick=()=>{if(valid(cur))show(cur+1);});
+form.querySelectorAll(".back").forEach(b=>b.onclick=()=>show(cur-1));
+form.querySelectorAll(".in").forEach(i=>i.addEventListener("input",()=>{const e=form.querySelector('.err[data-for="'+i.name+'"]');if(e&&e.classList.contains("on"))err(i.name,false);}));
+
+function waText(d){
+  return "היי נטע, נרשמתי למפגש הניסיון בניר צבי ביום שני 21.12\n"+
+    "שם: "+d.parent+"\nטלפון: "+d.phone+(d.email?"\nמייל: "+d.email:"")+
+    "\nהילד/ה: "+d.child+", גיל "+d.age+(d.school?" · "+d.school:"")+
+    (d.pains?"\nמה מוכר לי: "+d.pains:"")+"\n"+d.trial+(d.note?"\nחשוב לי שתדעי: "+d.note:"");
+}
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(form.elements.website.value)return; // מלכודת לרובוטים
+  const f=form.elements, btn=document.getElementById("send");
+  const data={
+    parent:f.parent.value.trim(), phone:cleanPhone(f.phone.value), email:f.email.value.trim(),
+    child:f.child.value.trim(), age:f.age.value, school:f.school.value.trim(),
+    pains:[...picked].sort().map(i=>PAINS[i][0]).join(", "),
+    trial:form.querySelector('input[name=trial]:checked').value,
+    note:f.note.value.trim(), consent:f.consent.checked?"כן":"לא",
+    source:"דף אינטרנט ניר צבי", page:location.href
+  };
+  const waUrl="https://wa.me/"+WA+"?text="+encodeURIComponent(waText(data));
+  if(!SCRIPT_URL){ // בלי גיליון: הפרטים נשלחים לנטע בוואטסאפ
+    window.open(waUrl,"_blank");
+    done(data,waUrl,false); return;
+  }
+  btn.disabled=true; btn.textContent="שולחים...";
+  try{
+    await fetch(SCRIPT_URL,{method:"POST",mode:"no-cors",body:new URLSearchParams(data)});
+    done(data,waUrl,true);
+  }catch(x){
+    btn.disabled=false; btn.textContent="שריינו לי מקום";
+    const s=document.getElementById("senderr"); s.classList.add("on");
+    s.innerHTML='משהו השתבש בשליחה. <a href="'+waUrl+'" target="_blank" rel="noopener"><b>לחצו כאן לשלוח לי את הפרטים בוואטסאפ</b></a>';
+  }
+});
+function done(d,waUrl,saved){
+  form.style.display="none";
+  document.getElementById("tname").textContent=d.parent.split(" ")[0];
+  if(!saved){
+    document.getElementById("tmsg").textContent="נפתח לך וואטסאפ עם הפרטים. רק ללחוץ שם על \"שליחה\", ואני חוזרת אליכם. אם הוואטסאפ לא נפתח, אפשר ללחוץ כאן:";
+    const w=document.getElementById("wasend"); w.href=waUrl; w.hidden=false;
+  }
+  const title="SKILLZ ניר צבי · מפגש ניסיון ("+d.child+")";
+  const details="קבוצת אחר הצהריים של SKILLZ · להביא בקבוק מים · שאלות: 054-5622733";
+  document.getElementById("gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(title)+"&dates=20261221T143000Z/20261221T160000Z&details="+encodeURIComponent(details)+"&location="+encodeURIComponent("חוות טבע האדם, ניר צבי");
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//SKILLZ//HE","BEGIN:VEVENT","UID:skillz-nz-2112@skillz","DTSTAMP:20261210T000000Z","DTSTART:20261221T143000Z","DTEND:20261221T160000Z","SUMMARY:"+title,"LOCATION:חוות טבע האדם\\, ניר צבי","DESCRIPTION:"+details,"BEGIN:VALARM","TRIGGER:-PT2H","ACTION:DISPLAY","DESCRIPTION:"+title,"END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+  document.getElementById("ics").href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));
+  document.getElementById("waze").href=WAZE;
+  document.getElementById("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent("היי נטע, זו/זה "+d.parent.split(" ")[0]+", נרשמנו למפגש הניסיון בניר צבי עם "+d.child+". יש לי שאלה:");
+  const t=document.getElementById("thanks"); t.classList.add("on"); t.scrollIntoView({behavior:"smooth",block:"center"});
+  confetti();
+}
+
+/* ===== קונפטי בצבעי המותג ===== */
+function confetti(){
+  if(RM)return;
+  const c=document.getElementById("confetti"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;
+  const col=["#5A6E4B","#7B8A6E","#C8323A","#E9DCC6","#3D4A33"];
+  const P=Array.from({length:120},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.5,r:4+Math.random()*6,c:col[Math.random()*5|0],vy:2+Math.random()*3,vx:-1+Math.random()*2,a:Math.random()*6,va:-.1+Math.random()*.2}));
+  let f=0;(function loop(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.y+=p.vy;p.x+=p.vx;p.a+=p.va;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore();});if(++f<220)requestAnimationFrame(loop);else x.clearRect(0,0,c.width,c.height);})();
+}
+
+/* ===== תנועה בגלילה ===== */
+if(RM)document.querySelectorAll(".rv").forEach(el=>el.classList.add("shown"));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("shown");io.unobserve(x.target);}}),{threshold:.12});
+document.querySelectorAll(".rv,.doodle").forEach(el=>io.observe(el));
+// הודעות ההורים: "מקלידה..." ואז ההודעה
+const mio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const m=x.target;mio.unobserve(m);setTimeout(()=>m.classList.add("typed"),RM?0:900);}}),{threshold:.5});
+document.querySelectorAll(".msg").forEach(m=>mio.observe(m));
+// פס התקדמות, פרלקסה וקו המסלול
+const prog=document.getElementById("prog"), pxs=[...document.querySelectorAll(".px")], track=document.getElementById("track"), fill=document.getElementById("fill");
+function onScroll(){
+  const h=document.documentElement; prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+  if(RM)return;
+  pxs.forEach(p=>{const r=p.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)p.style.transform="translateY("+((r.top+r.height/2-innerHeight/2)*-.12)+"px)";});
+  const r=track.getBoundingClientRect(); const pr=Math.min(1,Math.max(0,(innerHeight*.7-r.top)/r.height)); fill.style.height=(pr*(r.height-40))+"px";
+}
+addEventListener("scroll",onScroll,{passive:true}); onScroll();
+const sticky=document.getElementById("sticky"), hero=document.querySelector(".hero"), formSec=document.getElementById("form");
+let heroOut=false, formIn=false;
+new IntersectionObserver(([e])=>{heroOut=!e.isIntersecting;upd();}).observe(hero);
+new IntersectionObserver(([e])=>{formIn=e.isIntersecting;upd();},{threshold:.05}).observe(formSec);
+function upd(){sticky.classList.toggle("on",heroOut&&!formIn);}
+</script>
+</body>
+</html>
